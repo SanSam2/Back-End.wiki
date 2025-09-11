@@ -28,7 +28,7 @@
 
 ***********************
 
-##PaymentCancelOutBox에 대한 Application 흐름도##
+## PaymentCancelOutBox에 대한 Application 흐름도 ##
 <img width="609" height="452" alt="image" src="https://github.com/user-attachments/assets/b5b39aa3-c14b-43ad-8160-e29ae8fed8f5" />
 
 
