@@ -25,10 +25,8 @@
 
 이에, "취소하는 도중 부분에 대해서는, 큐에 넣고 재요청을 넣으면 어떨까?"를 생각하게 되었고
 큐를 RDB안에서 구현하기 위하여 PaymentCompensationOutBox를 만들게 되었습니다.
+<img width="609" height="452" alt="image" src="https://github.com/user-attachments/assets/b5b39aa3-c14b-43ad-8160-e29ae8fed8f5" />
+- PaymentCancelOutBox에 대한 Application 흐름도
 
 OutBox가 RDB로 구현이 되기에 Payment에 대한 부분 따로, 나중에 Order에 대해서도 나오더라도 따로 각 도메인별 개별 보상처리 로직이 필요하다고 느껴 아래와 같이 Payment에 특화된 엔티티를 만들게 되었습니다. 
-
-<img width="586" height="939" alt="image" src="https://github.com/user-attachments/assets/9d806635-2088-45f2-9d6b-68d9bdcb436a" />
-
-이후 Worker에서는 스프링 스케줄러를 돌려서, 매분마다 다시 돌릴 수 있도록 하였습니다.
 
