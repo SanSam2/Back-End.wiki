@@ -7,12 +7,11 @@
 
 ### 피크테스트 이전 스모크 테스트를 진행하며 Jaeger에서 발견한 병목(feat. DB Indexing) ###
 
-'''
-// 멱등성보장 : 같은 paymentKey면 기존 결과 반환
+#### 멱등성보장 : 같은 paymentKey면 기존 결과 반환
         Payments existing = paymentsRepository.findByPaymentKey(normalizePayment.paymentKey()).orElse(null);
         if (existing != null)
             return paymentMapper.toTossPaymentResponse(existing);
-'''
+
 <img width="1620" height="57" alt="상대적병목Indexing" src="https://github.com/user-attachments/assets/6598180a-c76d-4eb3-994a-db168377c3d4" />
 
 Jaeger로 보니 위 코드가 실행되는 과정에서, 상대적 병목이 발생하는 것을 확인하였습니다.
