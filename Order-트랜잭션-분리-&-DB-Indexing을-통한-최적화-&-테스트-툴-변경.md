@@ -85,8 +85,7 @@ ALTER TABLE orders ADD UNIQUE KEY uk_orders_order_number (order_number) , ALGORI
 
 주문번호로 주문을 조회해 오는데에 걸리는 시간 0.7초 (최대로 걸린시간 측정), 결제 승인하는데에 걸리는 총 시간 3초 (최대로 찍힌 confirmPayment AOP)가 걸리는 것을 확인할 수 있습니다.
 
-![image.png](attachment:2ee7e8c1-fa78-4ab5-add1-9d319c445a9c:image.png)
-
+<img width="2048" height="708" alt="image" src="https://github.com/user-attachments/assets/732f37f1-c716-42fa-ad93-efe78cf85052" />
 
 위 테스트는 3,000명 VUser가 Ramp-Up으로 순차 투입 각자 1~수회 요청하고 종료하는 테스트입니다.
 위 결과를 해석해보면, 서버가 돌아가고는 있으나 아래와 같은 문제를 발견할 수 있습니다.
