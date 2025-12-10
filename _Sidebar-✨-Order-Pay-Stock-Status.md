@@ -1,7 +1,7 @@
 # ✨ Order/Pay/Stock/Status #
 
 <details>
-<summary> 👨🏻‍💻 1차 MVP 이후 여정기 </summary>
+<summary> 👨🏻‍💻 1차 MVP 이후 완성하기까지 </summary>
 <div markdown = "1">
 
 - [[👨🏻‍💻 1. 재고 ERD 분리 과정|재고-ERD-분리-과정]]
